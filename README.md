@@ -1,5 +1,9 @@
-# Getting Started with [Fastify-CLI](https://www.npmjs.com/package/fastify-cli)
-This project was bootstrapped with Fastify-CLI.
+# Allput-together Backend Web Server
+
+The backend web server for the Allput-together service management application.
+
+Allput-together is a self-hosted service management platform built for personal, family, or small-business use.
+This web server is built with Fastify and is meant to serve as the primary entrypoint for all Allput server-side services.
 
 ## Available Scripts
 
